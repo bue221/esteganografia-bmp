@@ -1,0 +1,20 @@
+[project]
+name = "esteganografia-lsb"
+version = "0.1.0"
+description = "Esteganografía LSB en BMP con CLI sencilla"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "Usuario", email = "user@example.com" }
+]
+dependencies = [
+  "pillow>=10,<12",
+]
+
+[project.scripts]
+estego = "main:main"
+
+[tool.uv]
+dev-dependencies = []
+
+

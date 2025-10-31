@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.dist-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+.env/
+.envrc
+.python-version
+
+# UV
+.uv/
+
+# Tests & tooling caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Logs
+*.log
+
+# Editors/OS
+.DS_Store
+.idea/
+.vscode/
+
+# Byte-compiled / optimized / DLL files
+*$py.class
